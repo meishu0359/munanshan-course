@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>立即报名 - 穆南杉老师课程</title>
+    <meta name="description" content="预约穆南杉老师课程，填写报名信息。">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>穆南杉<span class="logo-text">老师</span></span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">返回首页</a></li>
+                    <li><a href="index.html#course">课程特色</a></li>
+                    <li><a href="index.html#teacher">老师介绍</a></li>
+                    <li><a href="index.html#outline">课程大纲</a></li>
+                    <li><a href="contact.html">立即报名</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 报名页面头部 -->
+    <section class="hero" style="padding: 4rem 0;">
+        <div class="container">
+            <h1>立即报名课程</h1>
+            <p class="hero-subtitle">填写报名信息，开启职业提升之旅</p>
+        </div>
+    </section>
+
+    <!-- 报名表单 -->
+    <section class="section">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background: white; border-radius: 10px; box-shadow: var(--shadow-lg); overflow: hidden;">
+                    <!-- 表单头部 -->
+                    <div style="background: linear-gradient(135deg, var(--primary-dark), var(--primary-blue)); color: white; padding: 2rem; text-align: center;">
+                        <h2 style="margin-bottom: 0.5rem;">课程报名申请表</h2>
+                        <p>请填写以下信息，我们将在24小时内与您联系确认</p>
+                    </div>
+                    
+                    <!-- 表单内容 -->
+                    <div style="padding: 2rem;">
+                        <form id="enrollment-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">姓名 *</label>
+                                <input type="text" id="name" class="form-control" placeholder="请输入您的姓名" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">手机号码 *</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="请输入您的手机号码" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="wechat">微信号</label>
+                                <input type="text" id="wechat" class="form-control" placeholder="请输入您的微信号（选填）">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">电子邮箱 *</label>
+                                <input type="email" id="email" class="form-control" placeholder="请输入您的电子邮箱" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">公司/学校</label>
+                                <input type="text" id="company" class="form-control" placeholder="请输入您的公司或学校名称（选填）">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="position">职位/专业</label>
+                                <input type="text" id="position" class="form-control" placeholder="请输入您的职位或专业（选填）">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="course-type">感兴趣课程类型 *</label>
+                                <select id="course-type" class="form-control" required>
+                                    <option value="" disabled selected>请选择感兴趣的课程类型</option>
+                                    <option value="职业素养提升">职业素养提升</option>
+                                    <option value="专业技能培训">专业技能培训</option>
+                                    <option value="团队管理能力">团队管理能力</option>
+                                    <option value="全套课程">全套课程（所有模块）</option>
+                                    <option value="企业定制">企业定制培训</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="schedule">期望上课时间 *</label>
+                                <select id="schedule" class="form-control" required>
+                                    <option value="" disabled selected>请选择期望的上课时间</option>
+                                    <option value="工作日晚上">工作日晚上（19:00-21:00）</option>
+                                    <option value="周末白天">周末白天（9:00-17:00）</option>
+                                    <option value="周末晚上">周末晚上（19:00-21:00）</option>
+                                    <option value="弹性时间">弹性时间（根据老师安排）</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="experience">相关工作经验</label>
+                                <input type="text" id="experience" class="form-control" placeholder="请输入您的工作经验年限（选填）">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="goal">学习目标 *</label>
+                                <textarea id="goal" class="form-control" rows="4" placeholder="请简要说明您希望通过课程达到什么样的学习目标" required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="source">如何了解到我们？</label>
+                                <select id="source" class="form-control">
+                                    <option value="" selected>请选择了解渠道</option>
+                                    <option value="朋友推荐">朋友推荐</option>
+                                    <option value="微信公众号">微信公众号</option>
+                                    <option value="社交媒体">社交媒体（微信/微博等）</option>
+                                    <option value="搜索引擎">搜索引擎</option>
+                                    <option value="线下活动">线下活动/讲座</option>
+                                    <option value="其他">其他</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="questions">其他问题或需求</label>
+                                <textarea id="questions" class="form-control" rows="3" placeholder="如有其他问题或特殊需求，请在此说明（选填）"></textarea>
+                            </div>
+                            
+                            <div class="form-group" style="margin-top: 2rem;">
+                                <button type="submit" class="cta-button" style="width: 100%; border: none; cursor: pointer;">
+                                    <i class="fas fa-paper-plane"></i> 提交报名申请
+                                </button>
+                            </div>
+                            
+                            <div style="text-align: center; margin-top: 1rem; font-size: 0.9rem; color: var(--gray-700);">
+                                <p>提交后，我们的课程顾问将在24小时内与您联系确认报名事宜。</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- 联系信息侧边栏 -->
+                <div style="margin-top: 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-dark); margin-bottom: 1.5rem;">课程费用说明</h3>
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                <i class="fas fa-check" style="position: absolute; left: 0; color: var(--primary-gold);"></i>
+                                单个模块课程：¥2,800/人
+                            </li>
+                            <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                <i class="fas fa-check" style="position: absolute; left: 0; color: var(--primary-gold);"></i>
+                                全套课程（4个模块）：¥9,800/人
+                            </li>
+                            <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                <i class="fas fa-check" style="position: absolute; left: 0; color: var(--primary-gold);"></i>
+                                3人及以上团报：享9折优惠
+                            </li>
+                            <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                <i class="fas fa-check" style="position: absolute; left: 0; color: var(--primary-gold);"></i>
+                                企业定制培训：根据需求报价
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-dark); margin-bottom: 1.5rem;">紧急联系</h3>
+                        <div style="margin-bottom: 1.5rem;">
+                            <p style="margin-bottom: 0.5rem;"><i class="fas fa-phone" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> 电话咨询：400-888-9999</p>
+                            <p style="margin-bottom: 0.5rem;"><i class="fab fa-weixin" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> 微信咨询：mss0359（媒叔）</p>
+                            <p style="margin-bottom: 0.5rem;"><i class="fas fa-envelope" style="color: var(--primary-blue); margin-right: 0.5rem;"></i> 邮箱联系：huhuagongzhu@163.com</p>
+                            <p><i class="fas fa-envelope" style="color: var(--primary-gold); margin-right: 0.5rem;"></i> 邮件咨询：course@munanshan.com</p>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">工作时间</h4>
+                            <p>周一至周五：9:00-18:00</p>
+                            <p>周六至周日：10:00-17:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="logo" style="font-size: 1.2rem; margin-bottom: 1rem;">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>穆南杉<span class="logo-text">老师</span></span>
+                    </div>
+                    <p style="opacity: 0.8;">专业培训 · 职业提升 · 成就未来</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">报名咨询</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="tel:400-888-9999" style="color: white; text-decoration: none;">400-888-9999</a></li>
+                        <li style="margin-top: 0.5rem;">微信：mss0359</li>
+                        <li style="margin-top: 0.5rem;">联系人：媒叔</li>
+                        <li style="margin-top: 0.5rem;">邮箱：huhuagongzhu@163.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 穆南杉老师课程培训中心. 保留所有权利.</p>
+                <p style="margin-top: 0.5rem; opacity: 0.8;">课程咨询：媒叔 微信：mss0359 | 邮箱：huhuagongzhu@163.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact-form.js"></script>
+</body>
+</html>

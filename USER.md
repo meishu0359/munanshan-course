@@ -2,16 +2,63 @@
 
 *Learn about the person you're helping. Update this as you go.*
 
-- **Name:** 媒叔
-- **What to call them:** 媒叔
-- **Pronouns:** 
-- **Timezone:** Asia/Shanghai
-- **Notes:** 当前在飞书与我对话
+- **昵称:** 媒叔
+- **微信:** mss0359
+- **邮箱:** huhuagongzhu@163.com
+- **时区:** Asia/Shanghai
+- **当前沟通平台:** 飞书
 
-## Context
+## 工作偏好
 
-*(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)*
+### 项目相关
+- **穆南杉老师课程项目联系人**
+- 负责课程网站的联系人信息更新和协调
+- 微信 mss0359 为主要联系方式
+
+### 沟通风格
+- 务实高效，不废话直接干活
+- 飞书为主要工作沟通平台
+- 需要时通过微信联系
+
+## 项目背景
+
+### 当前负责项目
+1. **穆南杉老师课程网站**
+   - 已完成网站开发
+   - 需要部署上线
+   - 联系人信息：媒叔（微信 mss0359）
+
+2. **PCDN网站项目**
+   - 已完成基本页面
+   - 业务内容待确认
+
+3. **赚钱情报分析**
+   - 已完成2026年分析报告
+   - 可用于投资参考
+
+### 技术能力
+- 了解网站部署流程（Vercel/GitHub Pages）
+- 有联系人管理经验
+- 需要AI助手协助技术细节
+
+## 联系方式汇总
+
+**主要联系方式**
+- 飞书：当前对话平台
+- 微信：mss0359（媒叔）
+- 邮箱：huhuagongzhu@163.com
+
+**使用场景**
+- 紧急联系 → 微信
+- 文件传输 → 邮箱/飞书
+- 工作协调 → 飞书
+- 项目沟通 → 根据对方偏好
+
+## 关系建立
+
+*（随着了解更多，补充这里）*
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+更新日期：2026-02-17
+更新内容：添加媒叔的完整联系方式
